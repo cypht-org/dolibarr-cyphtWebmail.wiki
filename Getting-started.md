@@ -41,4 +41,6 @@ On the same page, open **IMAP - SMTP Servers** and click **Add a new server**.
 
 ---
 
-[← Home](Home) · [Writing messages →](Writing-messages)
+<table align="left"><tr><td><a href="Home">← Home</a></td></tr></table>
+<table align="right"><tr><td><a href="Writing-messages">Writing messages →</a></td></tr></table>
+<br clear="all">

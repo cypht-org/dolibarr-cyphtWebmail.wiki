@@ -51,4 +51,6 @@ Open an issue on [GitHub](https://github.com/cypht-org/dolibarr-cyphtWebmail/iss
 
 ---
 
-[← Configuration](Configuration) · [Home](Home)
+<table align="left"><tr><td><a href="Configuration">← Configuration</a></td></tr></table>
+<table align="center"><tr><td><a href="Home">Home</a></td></tr></table>
+<br clear="all">

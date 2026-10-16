@@ -34,4 +34,7 @@ Dolibarr's own **Send email** button is still there, next to **New message**.
 
 ---
 
-[← Writing messages](Writing-messages) · [Home](Home) · [Home page box →](Home-page-box)
+<table align="left"><tr><td><a href="Writing-messages">← Writing messages</a></td></tr></table>
+<table align="right"><tr><td><a href="Home-page-box">Home page box →</a></td></tr></table>
+<table align="center"><tr><td><a href="Home">Home</a></td></tr></table>
+<br clear="all">

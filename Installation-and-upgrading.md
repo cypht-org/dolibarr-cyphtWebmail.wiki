@@ -57,4 +57,7 @@ The build needs the PHP command line, Composer, and `proc_open()` and `exec()` e
 
 ---
 
-[← Sender context](Sender-context) · [Home](Home) · [Configuration →](Configuration)
+<table align="left"><tr><td><a href="Sender-context">← Sender context</a></td></tr></table>
+<table align="right"><tr><td><a href="Configuration">Configuration →</a></td></tr></table>
+<table align="center"><tr><td><a href="Home">Home</a></td></tr></table>
+<br clear="all">

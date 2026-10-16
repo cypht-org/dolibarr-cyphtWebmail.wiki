@@ -73,4 +73,7 @@ Both also need the matching Dolibarr rights on third parties, so nobody sees a r
 
 ---
 
-[← Home page box](Home-page-box) · [Home](Home) · [Installation and upgrading →](Installation-and-upgrading)
+<table align="left"><tr><td><a href="Home-page-box">← Home page box</a></td></tr></table>
+<table align="right"><tr><td><a href="Installation-and-upgrading">Installation and upgrading →</a></td></tr></table>
+<table align="center"><tr><td><a href="Home">Home</a></td></tr></table>
+<br clear="all">

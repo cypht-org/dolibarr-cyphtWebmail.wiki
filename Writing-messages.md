@@ -57,4 +57,7 @@ A copy of what you send goes to **Sent** when your account has a profile, see [G
 
 ---
 
-[← Getting started](Getting-started) · [Home](Home) · [New message button →](New-message-button)
+<table align="left"><tr><td><a href="Getting-started">← Getting started</a></td></tr></table>
+<table align="right"><tr><td><a href="New-message-button">New message button →</a></td></tr></table>
+<table align="center"><tr><td><a href="Home">Home</a></td></tr></table>
+<br clear="all">

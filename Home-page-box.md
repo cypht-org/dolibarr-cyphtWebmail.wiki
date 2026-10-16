@@ -28,4 +28,7 @@ The box is on by default. Administrators can turn it off for everyone in the mod
 
 ---
 
-[← New message button](New-message-button) · [Home](Home) · [Sender context →](Sender-context)
+<table align="left"><tr><td><a href="New-message-button">← New message button</a></td></tr></table>
+<table align="right"><tr><td><a href="Sender-context">Sender context →</a></td></tr></table>
+<table align="center"><tr><td><a href="Home">Home</a></td></tr></table>
+<br clear="all">

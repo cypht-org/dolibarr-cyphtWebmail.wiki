@@ -65,4 +65,7 @@ A few advanced settings, like session lifetime or the address Dolibarr uses to c
 
 ---
 
-[← Installation and upgrading](Installation-and-upgrading) · [Home](Home) · [Troubleshooting →](Troubleshooting)
+<table align="left"><tr><td><a href="Installation-and-upgrading">← Installation and upgrading</a></td></tr></table>
+<table align="right"><tr><td><a href="Troubleshooting">Troubleshooting →</a></td></tr></table>
+<table align="center"><tr><td><a href="Home">Home</a></td></tr></table>
+<br clear="all">

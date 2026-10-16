@@ -36,4 +36,5 @@ How the module is built and how to extend it: [CONTRIBUTING.md](https://github.c
 
 ---
 
-[Getting started →](Getting-started)
+<table align="right"><tr><td><a href="Getting-started">Getting started →</a></td></tr></table>
+<br clear="all">
