@@ -1,6 +1,15 @@
 # Configuration
 
-For administrators. Open the module setup from **CyphtWeb** > **Module setup**, or with the gear next to **CyphtWebmail** in the module list.
+For administrators.
+
+## Open the setup page
+
+1. Click **CyphtWeb** in the top menu.
+2. Click **Module setup** at the bottom of the left menu.
+
+![Opening the module setup](images/open-setup.png)
+
+You can also open it with the gear next to **CyphtWebmail** in the module list, see [Installation and upgrading](Installation-and-upgrading#enable). **Module setup** is only shown to administrators.
 
 Change what you need and click **Save** at the bottom. Users get the change the next time they open the webmail, there is nothing to rebuild.
 
@@ -53,3 +62,7 @@ Release zips are already built, so you don't need **Generate / Rebuild Cypht con
 ## Other settings
 
 A few advanced settings, like session lifetime or the address Dolibarr uses to call itself, have no field on this page. They are set in **Home** > **Setup** > **Other**, the full list is in the [README](https://github.com/cypht-org/dolibarr-cyphtWebmail#configuration-reference).
+
+---
+
+[← Installation and upgrading](Installation-and-upgrading) · [Home](Home) · [Troubleshooting →](Troubleshooting)
