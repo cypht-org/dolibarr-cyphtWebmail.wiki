@@ -39,8 +39,6 @@ On the same page, open **IMAP - SMTP Servers** and click **Add a new server**.
 4. Leave **Create Profile** on. The profile holds your reply-to address and signature, and lets the webmail keep a copy of what you send in **Sent**.
 5. Click **Finish**.
 
-## Next
+---
 
-- [Writing messages](Writing-messages)
-- [New message button](New-message-button)
-- [Home page box](Home-page-box)
+[← Home](Home) · [Writing messages →](Writing-messages)
