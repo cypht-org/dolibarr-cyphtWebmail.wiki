@@ -31,3 +31,7 @@ Dolibarr's own **Send email** button is still there, next to **New message**.
 
 - **New message** sends from your own mailbox. The reply comes back to you, and you keep a copy in your **Sent** folder.
 - **Send email** sends through Dolibarr's mail settings and can attach the document's PDF. Use it when you need the PDF.
+
+---
+
+[← Writing messages](Writing-messages) · [Home](Home) · [Home page box →](Home-page-box)

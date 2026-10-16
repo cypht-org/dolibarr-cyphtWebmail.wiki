@@ -25,3 +25,7 @@ If you haven't opened the webmail for a day, the box is hidden until you open it
 ## Turning it off
 
 The box is on by default. Administrators can turn it off for everyone in the module setup, under **Home page**, see [Configuration](Configuration).
+
+---
+
+[← New message button](New-message-button) · [Home](Home) · [Sender context →](Sender-context)

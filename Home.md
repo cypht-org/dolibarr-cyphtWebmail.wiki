@@ -33,3 +33,7 @@ For everything else the webmail does, like folders, search, filters and contacts
 ## Developers
 
 How the module is built and how to extend it: [CONTRIBUTING.md](https://github.com/cypht-org/dolibarr-cyphtWebmail/blob/master/CONTRIBUTING.md).
+
+---
+
+[Getting started →](Getting-started)

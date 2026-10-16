@@ -54,3 +54,7 @@ The other buttons:
 - **Reset**: clear the form and start over.
 
 A copy of what you send goes to **Sent** when your account has a profile, see [Getting started](Getting-started).
+
+---
+
+[← Getting started](Getting-started) · [Home](Home) · [New message button →](New-message-button)

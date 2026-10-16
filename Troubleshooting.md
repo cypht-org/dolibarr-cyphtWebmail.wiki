@@ -48,3 +48,7 @@ Build again, those files are copied into Cypht during the build.
 ## Still stuck?
 
 Open an issue on [GitHub](https://github.com/cypht-org/dolibarr-cyphtWebmail/issues) with what you did, what you expected, and the error from Dolibarr's log if there is one.
+
+---
+
+[← Configuration](Configuration) · [Home](Home)

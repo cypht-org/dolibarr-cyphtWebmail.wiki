@@ -54,3 +54,7 @@ php scripts/build.php
 ```
 
 The build needs the PHP command line, Composer, and `proc_open()` and `exec()` enabled. You can also build from the module setup page with **Generate**, when Dolibarr isn't in production mode. See [CONTRIBUTING.md](https://github.com/cypht-org/dolibarr-cyphtWebmail/blob/master/CONTRIBUTING.md) for the rest.
+
+---
+
+[← Sender context](Sender-context) · [Home](Home) · [Configuration →](Configuration)
